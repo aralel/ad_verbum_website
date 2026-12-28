@@ -1,0 +1,21 @@
+# Ad Verbum
+
+> Ad Verbum is a free snake game for memorizing scripture, published by Aralel GmbH (Aachen, Germany). The player steers a snake to each word of a passage in the right order and avoids decoy words.
+
+- Platforms: Fire TV, Fire tablets, and Android phones and tablets (Android 7.1 or newer, landscape)
+- Store: Amazon Appstore, https://www.amazon.com/dp/B0H12XZQTM. Not on Google Play or the Apple App Store.
+- Price: free, with no ads, purchases, subscriptions or accounts
+- Passages: Quran 2:255 (Ayat al-Kursi, Arabic), Proverbs 3:5-6 (English), The Star-Spangled Banner, first verse (English)
+- Players cannot add their own text in the current version (1.0.6)
+- Controls: TV remote, game controller, touch, motion, keyboard
+- Works offline. Progress is stored on the device. Error and session reports go to a server operated by Aralel GmbH.
+
+## Pages
+
+- [How to play](https://adverbum.aralel.com/how-to-play.html): rules, scoring, controls and settings
+- [FAQ](https://adverbum.aralel.com/faq.html): devices, passages, price, steering
+- [Support](https://adverbum.aralel.com/support.html): contact and quick fixes
+- [Privacy policy](https://adverbum.aralel.com/privacy.html): data processed by the game and this website
+- [Delete your data](https://adverbum.aralel.com/delete-data.html): how to remove progress and error reports
+- [Terms of use](https://adverbum.aralel.com/terms.html)
+- [Impressum](https://adverbum.aralel.com/impressum.html): company details

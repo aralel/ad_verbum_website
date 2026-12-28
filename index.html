@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ad Verbum: the snake game for memorizing scripture</title>
+  <meta name="description" content="Memorize Ayat al-Kursi, Proverbs 3:5-6 or the American anthem by steering a snake to each word in order. Free for Fire TV and Android, with no ads.">
+  <link rel="canonical" href="https://adverbum.aralel.com/">
+  <meta name="theme-color" content="#070b14">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Ad Verbum">
+  <meta property="og:title" content="Ad Verbum: the snake game for memorizing scripture">
+  <meta property="og:description" content="Memorize Ayat al-Kursi, Proverbs 3:5-6 or the American anthem by steering a snake to each word in order. Free for Fire TV and Android, with no ads.">
+  <meta property="og:url" content="https://adverbum.aralel.com/">
+  <meta property="og:image" content="https://adverbum.aralel.com/assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Ad Verbum: a snake made of the words Trust in the LORD on a dark board">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/favicon.ico" sizes="32x32">
+  <link rel="icon" href="/assets/icon-512.png" type="image/png" sizes="512x512">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+  <link rel="preload" href="/assets/fonts/alegreya-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/style.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": [
+    "VideoGame",
+    "MobileApplication"
+  ],
+  "name": "Ad Verbum",
+  "url": "https://adverbum.aralel.com/",
+  "description": "A snake game for memorizing scripture: steer the snake to each word of a passage in the right order and avoid the decoys.",
+  "image": "https://adverbum.aralel.com/assets/icon-512.png",
+  "applicationCategory": "GameApplication",
+  "genre": [
+    "Educational",
+    "Word game"
+  ],
+  "operatingSystem": "Android 7.1 or later, Fire OS",
+  "gamePlatform": [
+    "Fire TV",
+    "Android"
+  ],
+  "playMode": "SinglePlayer",
+  "softwareVersion": "1.0.6",
+  "inLanguage": "en",
+  "installUrl": "https://www.amazon.com/dp/B0H12XZQTM",
+  "publisher": {
+    "@type": "Organization",
+    "@id": "https://www.aralel.com/#organization",
+    "name": "Aralel GmbH",
+    "url": "https://www.aralel.com/"
+  },
+  "author": {
+    "@type": "Organization",
+    "@id": "https://www.aralel.com/#organization",
+    "name": "Aralel GmbH",
+    "url": "https://www.aralel.com/"
+  },
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  }
+}
+  </script>
+  <script type="module" src="/scripts/demo.js"></script>
+  <noscript><style>.demo { display: none; }</style></noscript>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="/"><img src="/assets/icon-64.png" width="40" height="40" alt="">Ad Verbum</a>
+      <nav aria-label="Main">
+        <ul class="link-row">
+          <li><a href="/how-to-play.html">How to play</a></li>
+          <li><a href="/faq.html">FAQ</a></li>
+          <li><a href="/support.html">Support</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="wrap">
+    <section class="hero">
+      <div class="hero-copy">
+        <h1>Learn it word for word.</h1>
+        <p class="lead">Ad Verbum is a snake game for memorizing scripture. Steer the snake to each word of the passage, in order, and leave the decoys alone.</p>
+        <a class="store-link" href="https://www.amazon.com/dp/B0H12XZQTM" target="_blank" rel="noopener"><img src="/assets/badge-amazon-appstore-en.png" width="572" height="168" alt="Available at Amazon Appstore"></a>
+        <p class="fine">Free for Fire TV and Android. No ads, no purchases, no account.</p>
+      </div>
+      <div class="demo" role="group" aria-label="Playable sample">
+        <fieldset class="track-picker">
+          <legend class="visually-hidden">Choose a passage</legend>
+          <label><input type="radio" name="track" value="bible" checked><span>Bible</span></label>
+          <label><input type="radio" name="track" value="quran"><span>Quran</span></label>
+          <label><input type="radio" name="track" value="anthem"><span>Anthem</span></label>
+        </fieldset>
+        <div class="board has-hints" tabindex="0" role="group" aria-label="Word board. Arrow keys steer, Space pauses.">
+          <div class="board-cells is-square" aria-hidden="true"></div>
+          <div class="board-overlay">
+            <div class="board-card">
+              <p>Eat the words in order</p>
+              <button class="button" type="button">Play</button>
+            </div>
+          </div>
+        </div>
+        <div class="steer-pad">
+          <button class="button quiet" type="button" data-direction="left" aria-label="Steer left">←</button>
+          <button class="button quiet" type="button" data-direction="up" aria-label="Steer up">↑</button>
+          <button class="button quiet" type="button" data-direction="down" aria-label="Steer down">↓</button>
+          <button class="button quiet" type="button" data-direction="right" aria-label="Steer right">→</button>
+        </div>
+        <p class="phrase">Trust in the LORD with all your heart</p>
+        <div class="demo-status">
+          <span class="demo-score">Score 0</span>
+          <label><input type="checkbox" name="hints" checked>Color hints</label>
+        </div>
+        <p class="visually-hidden" role="status"></p>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Three passages to know by heart</h2>
+      <p>Pick one when the game starts. Each has its own decoy words and its own music.</p>
+      <ul class="passages">
+        <li>
+          <div><h3>Quran 2:255</h3><p>Ayat al-Kursi, in Arabic, set right to left with joined letters</p></div>
+          <blockquote class="arabic" lang="ar" dir="rtl">اللَّهُ لَا إِلَٰهَ إِلَّا هُوَ الْحَيُّ الْقَيُّومُ</blockquote>
+        </li>
+        <li>
+          <div><h3>Proverbs 3:5-6</h3><p>In English</p></div>
+          <blockquote>Trust in the <span class="small-caps">Lord</span> with all your heart and lean not on your own understanding</blockquote>
+        </li>
+        <li>
+          <div><h3>The Star-Spangled Banner</h3><p>The first verse of the American anthem</p></div>
+          <blockquote>O say can you see, by the dawn’s early light</blockquote>
+        </li>
+      </ul>
+    </section>
+
+    <section class="section split">
+      <div>
+        <h2>The snake becomes the verse</h2>
+        <p>Each correct word joins the snake at its head, so the passage grows across the board as you learn it. The next word always shows beside the board.</p>
+        <p>There are no walls. The snake leaves one edge and comes back on the other. Only its own tail can end the run.</p>
+        <p>A wrong word costs a few points and your streak. The more you slip in a row, the less each slip costs.</p>
+        <p><a href="/how-to-play.html">Read the full rules and controls</a></p>
+      </div>
+      <div class="table-scroll">
+        <table>
+          <caption>What a bite is worth with four decoys on the board</caption>
+          <thead><tr><th scope="col">Bite</th><th scope="col">First</th><th scope="col">Second in a row</th><th scope="col">Third in a row</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Correct word</th><td class="gain">+40</td><td class="gain">+60</td><td class="gain">+80</td></tr>
+            <tr><th scope="row">Wrong word</th><td class="loss">−8</td><td class="loss">−5</td><td class="loss">−2</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Set it to your level</h2>
+      <dl class="options">
+        <div><dt>Turtle, Human or Rabbit</dt><dd>Three speeds. In each one, the snake moves faster with every correct word.</dd></div>
+        <div><dt>Color hints on or off</dt><dd>Start with green for the right word and red for traps. Turn the colors off when you want to rely on memory.</dd></div>
+        <div><dt>Decoys that stay</dt><dd>Keep old decoys on the board between bites. It gets crowded, and correct words score more.</dd></div>
+        <div><dt>Your kind of steering</dt><dd>Turn relative to the snake with left and right only, or point where it should go.</dd></div>
+        <div><dt>Any controller you have</dt><dd>Fire TV remote, gamepad, touch, tilt or keyboard. The help screen shows the controls for what is connected.</dd></div>
+        <div><dt>Progress that is saved</dt><dd>Your best score and how far you got in each passage stay on your device.</dd></div>
+      </dl>
+    </section>
+
+    <section class="section closing">
+      <h2>Start with one verse tonight.</h2>
+      <a class="store-link" href="https://www.amazon.com/dp/B0H12XZQTM" target="_blank" rel="noopener"><img src="/assets/badge-amazon-appstore-en.png" width="572" height="168" alt="Available at Amazon Appstore"></a>
+      <p class="fine">Works offline. Needs Android 7.1 or newer.</p>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <nav aria-label="Footer">
+        <ul class="link-row">
+          <li><a href="/how-to-play.html">How to play</a></li>
+          <li><a href="/faq.html">FAQ</a></li>
+          <li><a href="/support.html">Support</a></li>
+          <li><a href="/privacy.html">Privacy</a></li>
+          <li><a href="/terms.html">Terms</a></li>
+          <li><a href="/delete-data.html">Delete your data</a></li>
+          <li><a href="/impressum.html">Impressum</a></li>
+        </ul>
+      </nav>
+      <p>© 2026 <a href="https://www.aralel.com/" target="_blank" rel="noopener">Aralel GmbH</a>, Aachen. Amazon, Fire TV and all related marks are trademarks of Amazon.com, Inc. or its affiliates.</p>
+    </div>
+  </footer>
+</body>
+</html>
