@@ -32,8 +32,11 @@ show `404.html` for missing pages; open `/404.html` directly.
 
 ## Deploy
 
-The site is prepared for GitHub Pages. Publish the contents of this folder at the root of a Pages site and point a `CNAME`
-DNS record for `adverbum` at `aralel.github.io`. With another host, change the hosting paragraph in `privacy.html`.
+The site is live at https://adverbum.aralel.com. It is hosted on GitHub Pages (`aralel/ad_verbum_website`) and delivered through
+Cloudflare. If you change the host or turn Cloudflare off, or turn on Cloudflare Web Analytics, update "This website" in `privacy.html`.
+
+Cloudflare replaces email addresses with a script. The `<!--email_off-->` comments prevent this, so the addresses in the
+Impressum also work without JavaScript. Use them for every new email address.
 
 ## When the game changes
 
